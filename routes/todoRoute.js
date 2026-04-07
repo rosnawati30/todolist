@@ -13,6 +13,6 @@ router.put('/todos/:id', todoControllers.editTodo)
 
 router.patch('/todos/:id/status', todoControllers.editStatus)
 
-router.delete('todos/:id', todoControllers.removeTodo)
+router.delete('/todos/:id', todoControllers.removeTodo)
 
 module.exports = router
